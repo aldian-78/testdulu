@@ -1,11 +1,11 @@
 services:
   postgres:
     image: postgres:16
-    container_name: postgres
+    container_name: postgres    
     environment:
-      POSTGRES_USER: aldian
-      POSTGRES_PASSWORD: "*Nik_6471053101780013"
-      POSTGRES_DB: testdb
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}        
     ports:
       - "5432:5432"
 
