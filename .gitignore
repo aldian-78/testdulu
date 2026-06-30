@@ -1,0 +1,18 @@
+# IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Build
+build/
+out/
+
+# React
+node_modules/
+
+# Environment
+.env
+
+# Logs
+*.log
